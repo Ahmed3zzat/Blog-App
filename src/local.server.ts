@@ -1,6 +1,5 @@
-
 import "dotenv/config";
-import { createApp } from "./app.js";
+import { createApp } from "./app.factory.js";
 
 const app = await createApp();
 const port = process.env.PORT || 3000;

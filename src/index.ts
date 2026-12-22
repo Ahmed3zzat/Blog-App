@@ -2,7 +2,6 @@
 // import express from "express";
 // import { bootstrap } from "./app.controller.js";
 
-
 // const app = express();
 // const port = process.env.PORT || 5000;
 
@@ -12,10 +11,8 @@
 //   console.log(`Server running on http://localhost:${port}`);
 // });
 
-
-
 import "dotenv/config";
-import { createApp } from "./app.js";
+import { createApp } from "./app.factory.js";
 
 const app = await createApp();
 
