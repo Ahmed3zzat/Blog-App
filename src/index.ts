@@ -11,6 +11,8 @@
 //   console.log(`Server running on http://localhost:${port}`);
 // });
 
+/// <reference path="./custom.d.ts" />
+
 import "dotenv/config";
 import { createApp } from "./app.factory.js";
 
